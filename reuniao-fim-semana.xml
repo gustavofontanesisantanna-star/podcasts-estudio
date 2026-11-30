@@ -10,6 +10,28 @@
   <itunes:block>Yes</itunes:block>
   <itunes:image href="https://gustavofontanesisantanna-star.github.io/podcasts-estudio/reuniao-fim-semana.png"/>
   <item>
+    <title>Cântico 46 · Obrigado, Jeová!</title>
+    <description>Reunião do fim de semana · 7-13 de dezembro · parte 1 de 2</description>
+    <guid isPermaLink="false">reu-finde_pt-2026-12-07-cancion-w-ini-46</guid>
+    <pubDate>Mon, 30 Nov 2026 09:33:23 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/529847/1/o/sjjc_T_046.mp3" length="7150994" type="audio/mpeg"/>
+    <itunes:duration>222</itunes:duration>
+    <itunes:season>50</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>A Sentinela · Mostre que você é grato — Por que e como?</title>
+    <description>Reunião do fim de semana · 7-13 de dezembro · parte 2 de 2</description>
+    <guid isPermaLink="false">reu-finde_pt-2026-12-07-atalaya-2026601</guid>
+    <pubDate>Mon, 30 Nov 2026 09:33:24 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e02c9cb/1/o/w_T_202610_02.mp3" length="8568413" type="audio/mpeg"/>
+    <itunes:duration>1063</itunes:duration>
+    <itunes:season>50</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
     <title>Cântico 22 · Que venha o reino de Deus!</title>
     <description>Reunião do fim de semana · 30 de novembro–6 de dezembro · parte 1 de 3</description>
     <guid isPermaLink="false">reu-finde_pt-2026-11-30-cancion-w-ini-22</guid>

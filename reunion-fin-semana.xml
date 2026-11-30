@@ -10,6 +10,28 @@
   <itunes:block>Yes</itunes:block>
   <itunes:image href="https://gustavofontanesisantanna-star.github.io/podcasts-estudio/reunion-fin-semana.png"/>
   <item>
+    <title>Canción 46 · Gracias, Jehová</title>
+    <description>Reunión del fin de semana · 7-13 de diciembre · parte 1 de 2</description>
+    <guid isPermaLink="false">reu-finde_es-2026-12-07-cancion-w-ini-46</guid>
+    <pubDate>Mon, 30 Nov 2026 09:33:23 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/a3650bf/2/o/sjjc_S_046.mp3" length="7105068" type="audio/mpeg"/>
+    <itunes:duration>221</itunes:duration>
+    <itunes:season>50</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>La Atalaya · Razones y sugerencias para demostrar agradecimiento</title>
+    <description>Reunión del fin de semana · 7-13 de diciembre · parte 2 de 2</description>
+    <guid isPermaLink="false">reu-finde_es-2026-12-07-atalaya-2026601</guid>
+    <pubDate>Mon, 30 Nov 2026 09:33:24 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/85474df/1/o/w_S_202610_02.mp3" length="8545564" type="audio/mpeg"/>
+    <itunes:duration>1060</itunes:duration>
+    <itunes:season>50</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
     <title>Canción 22 · ¡Que venga el Reino que Dios ha establecido!</title>
     <description>Reunión del fin de semana · 30 de noviembre a 6 de diciembre · parte 1 de 3</description>
     <guid isPermaLink="false">reu-finde_es-2026-11-30-cancion-w-ini-22</guid>
