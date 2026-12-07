@@ -10,6 +10,28 @@
   <itunes:block>Yes</itunes:block>
   <itunes:image href="https://gustavofontanesisantanna-star.github.io/podcasts-estudio/reuniao-fim-semana.png"/>
   <item>
+    <title>A Sentinela · É um privilégio poder participar em milagres modernos!</title>
+    <description>Reunião do fim de semana · 14-20 de dezembro · parte 1 de 2</description>
+    <guid isPermaLink="false">reu-finde_pt-2026-12-14-atalaya-2026602</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:39 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/c6a620c/1/o/w_T_202610_03.mp3" length="9249694" type="audio/mpeg"/>
+    <itunes:duration>1147</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Cântico 154 · Eterno amor</title>
+    <description>Reunião do fim de semana · 14-20 de dezembro · parte 2 de 2</description>
+    <guid isPermaLink="false">reu-finde_pt-2026-12-14-cancion-w-fin-154</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:40 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/15fc440/1/o/sjjc_T_154.mp3" length="7567674" type="audio/mpeg"/>
+    <itunes:duration>235</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
     <title>Cântico 46 · Obrigado, Jeová!</title>
     <description>Reunião do fim de semana · 7-13 de dezembro · parte 1 de 2</description>
     <guid isPermaLink="false">reu-finde_pt-2026-12-07-cancion-w-ini-46</guid>
@@ -116,28 +138,6 @@
     <enclosure url="https://cfp2.jw-cdn.org/a/b8dc2c/1/o/w_T_202609_03.mp3" length="9524238" type="audio/mpeg"/>
     <itunes:duration>1181</itunes:duration>
     <itunes:season>47</itunes:season>
-    <itunes:episode>2</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>A Sentinela · Como desenvolver “um coração obediente”</title>
-    <description>Reunião do fim de semana · 9-15 de novembro · parte 1 de 2</description>
-    <guid isPermaLink="false">reu-finde_pt-2026-11-09-atalaya-2026561</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:17 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/5fb17a6/1/o/w_T_202609_02.mp3" length="9174726" type="audio/mpeg"/>
-    <itunes:duration>1140</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>1</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Cântico 88 · Os teus caminhos quero entender</title>
-    <description>Reunião do fim de semana · 9-15 de novembro · parte 2 de 2</description>
-    <guid isPermaLink="false">reu-finde_pt-2026-11-09-cancion-w-fin-88</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:18 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/33eddcc/1/o/sjjc_T_088.mp3" length="6078990" type="audio/mpeg"/>
-    <itunes:duration>189</itunes:duration>
-    <itunes:season>46</itunes:season>
     <itunes:episode>2</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>

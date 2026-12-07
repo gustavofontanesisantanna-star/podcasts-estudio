@@ -10,6 +10,83 @@
   <itunes:block>Yes</itunes:block>
   <itunes:image href="https://gustavofontanesisantanna-star.github.io/podcasts-estudio/reunion-entre-semana.png"/>
   <item>
+    <title>Guía de actividades · 14-20 de diciembre</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 1 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-guia</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:34 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/355651/1/o/mwb_S_202611_07.mp3" length="2788982" type="audio/mpeg"/>
+    <itunes:duration>340</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Lectura de la Biblia · Ezequiel 5</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 2 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-biblia-26-5</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:35 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/cd4efc/1/o/nwt_26_Eze_S_05.mp3" length="2168611" type="audio/mpeg"/>
+    <itunes:duration>266</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Lectura de la Biblia · Ezequiel 6</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 3 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-biblia-26-6</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:36 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/04bddd/1/o/nwt_26_Eze_S_06.mp3" length="1682699" type="audio/mpeg"/>
+    <itunes:duration>205</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Canción 153 · Por ti seré valiente</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 4 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-cancion-med-153</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:37 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/cf9438b/1/o/sjjc_S_153.mp3" length="8466494" type="audio/mpeg"/>
+    <itunes:duration>263</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Video · Seamos neutrales en los eventos públicos</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 5 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-video-pub-jwb_201903_3_VIDEO</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:38 -0300</pubDate>
+    <enclosure url="https://github.com/gustavofontanesisantanna-star/podcasts-estudio/releases/download/audios/video-S-pub-jwb-201903-3-video.m4a" length="4295498" type="audio/mp4"/>
+    <itunes:duration>265</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Estudio bíblico · CAPÍTULO 21 | SAMUEL: Un niño que anunció con valor un mensaje de Jehová</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 6 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-estudio-1102025921</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:39 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/818b5c/1/o/wcg_S_25.mp3" length="9871152" type="audio/mpeg"/>
+    <itunes:duration>614</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>Canción 133 · Sirvamos a Jehová en nuestra juventud</title>
+    <description>Reunión de entre semana · 14-20 de diciembre · parte 7 de 7</description>
+    <guid isPermaLink="false">reu-entre_es-2026-12-14-cancion-fin-133</guid>
+    <pubDate>Mon, 07 Dec 2026 09:32:40 -0300</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/1405c94/1/o/sjjc_S_133.mp3" length="5360787" type="audio/mpeg"/>
+    <itunes:duration>166</itunes:duration>
+    <itunes:season>51</itunes:season>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
     <title>Canción 71 · ¡Somos los guerreros de Jehová!</title>
     <description>Reunión de entre semana · 7-13 de diciembre · parte 1 de 7</description>
     <guid isPermaLink="false">reu-entre_es-2026-12-07-cancion-ini-71</guid>
@@ -337,83 +414,6 @@
     <itunes:duration>585</itunes:duration>
     <itunes:season>47</itunes:season>
     <itunes:episode>8</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Canción 98 · Las Escrituras están inspiradas por Dios</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 1 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-cancion-ini-98</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:12 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/b65eed/1/o/sjjc_S_098.mp3" length="6332716" type="audio/mpeg"/>
-    <itunes:duration>197</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>1</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Guía de actividades · 9-15 de noviembre</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 2 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-guia</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:13 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/291fac/1/o/mwb_S_202611_02.mp3" length="3491862" type="audio/mpeg"/>
-    <itunes:duration>429</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>2</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Lectura de la Biblia · Jeremías 51</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 3 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-biblia-24-51</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:14 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/90b6d2/1/o/nwt_24_Jer_S_51.mp3" length="6681919" type="audio/mpeg"/>
-    <itunes:duration>829</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>3</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Lectura de la Biblia · Jeremías 52</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 4 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-biblia-24-52</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:15 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/aacf41/1/o/nwt_24_Jer_S_52.mp3" length="3255948" type="audio/mpeg"/>
-    <itunes:duration>401</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>4</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Video · Nuestras donaciones le dan gloria a Jehová</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 5 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-video-pub-mwbv_202611_1_VIDEO</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:16 -0300</pubDate>
-    <enclosure url="https://github.com/gustavofontanesisantanna-star/podcasts-estudio/releases/download/audios/video-S-pub-mwbv-202611-1-video.m4a" length="5966504" type="audio/mp4"/>
-    <itunes:duration>368</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>5</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Estudio bíblico · CAPÍTULO 16 | BARAC Y DÉBORA: “Claro que iré contigo”</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 6 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-estudio-1102025916</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:17 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/f00c178/2/o/wcg_S_20.mp3" length="8985136" type="audio/mpeg"/>
-    <itunes:duration>557</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>6</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-    <title>Canción 150 · ¡Jehová será tu Salvador!</title>
-    <description>Reunión de entre semana · 9-15 de noviembre · parte 7 de 7</description>
-    <guid isPermaLink="false">reu-entre_es-2026-11-09-cancion-fin-150</guid>
-    <pubDate>Wed, 11 Nov 2026 10:31:18 -0300</pubDate>
-    <enclosure url="https://cfp2.jw-cdn.org/a/3e35ca7/1/o/sjjc_S_150.mp3" length="6828283" type="audio/mpeg"/>
-    <itunes:duration>212</itunes:duration>
-    <itunes:season>46</itunes:season>
-    <itunes:episode>7</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
 </channel>
